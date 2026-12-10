@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BaileyKeating.ComparatorChecks.symplecticPolynomial",
+    "BaileyKeating.ComparatorChecks.orthogonalPolynomial",
+    "BaileyKeating.ComparatorChecks.symplecticGTCount",
+    "BaileyKeating.ComparatorChecks.symplecticPrintedCount",
+    "BaileyKeating.ComparatorChecks.orthogonalGTCount",
+    "BaileyKeating.ComparatorChecks.orthogonalReducedCount",
+    "BaileyKeating.ComparatorChecks.orthogonalExceptional",
+    "BaileyKeating.ComparatorChecks.symplecticMain",
+    "BaileyKeating.ComparatorChecks.symmetryCount",
+    "BaileyKeating.ComparatorChecks.symmetryProduct",
+    "BaileyKeating.ComparatorChecks.symmetryMain"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

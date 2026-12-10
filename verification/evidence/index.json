@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "file": "CorrectedOrthogonal.Solution.probe.txt",
+      "original_sha256": "1066031936ca065d683f5c20264c92fcf41a78bd814442b2b85c6fb53336fe23",
+      "public_sha256": "1066031936ca065d683f5c20264c92fcf41a78bd814442b2b85c6fb53336fe23",
+      "adaptation": "Host paths, source-history identifiers and run metadata omitted where present; result lines preserved."
+    },
+    {
+      "file": "Solution.probe.txt",
+      "original_sha256": "3c78a778c4cf880c6c666841e4e50df87f2c802b40931c1694eb66fc6c6f4f5d",
+      "public_sha256": "3c78a778c4cf880c6c666841e4e50df87f2c802b40931c1694eb66fc6c6f4f5d",
+      "adaptation": "Host paths, source-history identifiers and run metadata omitted where present; result lines preserved."
+    },
+    {
+      "file": "actions-comparator-verdicts.txt",
+      "original_sha256": "926f9119418924c7a5988d8911af548cefb4488ebf38ed5bc6894e7b3eee82bf",
+      "public_sha256": "a34f2866e187cb63a36ef852eb63dc6f464d45cd898e87e35f26feb860f931c9",
+      "adaptation": "Host paths, source-history identifiers and run metadata omitted where present; result lines preserved."
+    },
+    {
+      "file": "actions-first-sandboxed-attempt.txt",
+      "original_sha256": "07f7d2c0f9819b51d0a9b66121f5358641484768b67fc97a6fc32694c8155f45",
+      "public_sha256": "9a885e9f0ee9bc7aafd9b10bc92b1ed5632e5ba6a6258fe811925a7a3d910bd3",
+      "adaptation": "Host paths, source-history identifiers and run metadata omitted where present; result lines preserved."
+    },
+    {
+      "file": "cloud-build-and-replay.txt",
+      "original_sha256": "d19f064333b66fac8cea8d9b497f673eeef1095c82bd86cb9501365f8c64157c",
+      "public_sha256": "06b12fc072e98bd9cd37de2461be48ec17546dd7d007153c6fcba566a68cdd36",
+      "adaptation": "Host paths, source-history identifiers and run metadata omitted where present; result lines preserved."
+    },
+    {
+      "file": "cloud-sandbox.txt",
+      "original_sha256": "78a9caa084270c8fcd5286a3929afbef728f699d384eb012eb35670a5a030da4",
+      "public_sha256": "78a9caa084270c8fcd5286a3929afbef728f699d384eb012eb35670a5a030da4",
+      "adaptation": "Host paths, source-history identifiers and run metadata omitted where present; result lines preserved."
+    },
+    {
+      "file": "corrected-import-closure.txt",
+      "original_sha256": "b53e2d26ef6b352a14d86c61e1d8dc4346820a4ddce9e08998d791536acc65c1",
+      "public_sha256": "b53e2d26ef6b352a14d86c61e1d8dc4346820a4ddce9e08998d791536acc65c1",
+      "adaptation": "Host paths, source-history identifiers and run metadata omitted where present; result lines preserved."
+    },
+    {
+      "file": "exact-types.txt",
+      "original_sha256": "c6d206cdc3e53e2758f87865068605465c3169d4b53edbf2b1df55f47f7acc7b",
+      "public_sha256": "c6d206cdc3e53e2758f87865068605465c3169d4b53edbf2b1df55f47f7acc7b",
+      "adaptation": "Host paths, source-history identifiers and run metadata omitted where present; result lines preserved."
+    },
+    {
+      "file": "main-import-closure.txt",
+      "original_sha256": "f83d622eb9250156408335baf9661198fe4257c0cc3317fda8e8f406f875fa9c",
+      "public_sha256": "f83d622eb9250156408335baf9661198fe4257c0cc3317fda8e8f406f875fa9c",
+      "adaptation": "Host paths, source-history identifiers and run metadata omitted where present; result lines preserved."
+    },
+    {
+      "file": "nanoda-config.json",
+      "original_sha256": "b8950eaafca6f536cb1d68579824594881136c6b74c2f9fd569d80f21ed7b4f8",
+      "public_sha256": "b8950eaafca6f536cb1d68579824594881136c6b74c2f9fd569d80f21ed7b4f8",
+      "adaptation": "Host paths, source-history identifiers and run metadata omitted where present; result lines preserved."
+    },
+    {
+      "file": "nanoda-corrected-orthogonal.txt",
+      "original_sha256": "433e58fcbf7ed2c1a3bc9cee45eb980124d2b172bc6a57a04847bca6b54e5a21",
+      "public_sha256": "433e58fcbf7ed2c1a3bc9cee45eb980124d2b172bc6a57a04847bca6b54e5a21",
+      "adaptation": "Host paths, source-history identifiers and run metadata omitted where present; result lines preserved."
+    },
+    {
+      "file": "nanoda-main.txt",
+      "original_sha256": "4384214dc56423a9aea108467c6aed6bced95f2a74b9c9a35027f025718ab6b5",
+      "public_sha256": "4384214dc56423a9aea108467c6aed6bced95f2a74b9c9a35027f025718ab6b5",
+      "adaptation": "Host paths, source-history identifiers and run metadata omitted where present; result lines preserved."
+    },
+    {
+      "file": "nanoda-tag-probe.txt",
+      "original_sha256": "ab5410b22f70642220d3aacc5462654c1e92fb171e164d63e006745fdd872232",
+      "public_sha256": "ab5410b22f70642220d3aacc5462654c1e92fb171e164d63e006745fdd872232",
+      "adaptation": "Host paths, source-history identifiers and run metadata omitted where present; result lines preserved."
+    },
+    {
+      "file": "production-declaration-audit.txt",
+      "original_sha256": "859ba8b5b88e3c61ab6668bc63be75323a3fe94c6214531b011a7faebfa4ff67",
+      "public_sha256": "859ba8b5b88e3c61ab6668bc63be75323a3fe94c6214531b011a7faebfa4ff67",
+      "adaptation": "Host paths, source-history identifiers and run metadata omitted where present; result lines preserved."
+    }
+  ],
+  "scope": "Historical checks on token-identical mathematical source. Public copies may be excerpts or redacted, as recorded per file."
+}

@@ -1,0 +1,7 @@
+Lean 4.24.0 declaration-type diagnostics in isolated checkout.
+For each configured target, compare repr of (getConstInfo target).type in separately imported Challenge and Solution environments.
+Both diff -u invocations exited 0.
+24d4c1f0647c3abd1f9b39eec1bfa6b1f46d04179eed62501e231e60a02d8074  Challenge.txt
+24d4c1f0647c3abd1f9b39eec1bfa6b1f46d04179eed62501e231e60a02d8074  Solution.txt
+dba408986851c1b8167d5f0b9b4d4a7fb575e458b532eb2fccd2d2bce7560f74  CorrectedOrthogonal.Challenge.txt
+dba408986851c1b8167d5f0b9b4d4a7fb575e458b532eb2fccd2d2bce7560f74  CorrectedOrthogonal.Solution.txt

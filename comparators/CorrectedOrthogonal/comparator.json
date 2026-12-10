@@ -1,0 +1,13 @@
+{
+  "challenge_module": "CorrectedOrthogonal.Challenge",
+  "solution_module": "CorrectedOrthogonal.Solution",
+  "theorem_names": [
+    "BaileyKeating.ComparatorChecks.orthogonalCorrectedMain"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

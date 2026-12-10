@@ -1,0 +1,78 @@
+Historical Ubuntu 24.04 verification, 5 December 2026.
+Excerpt with the two sandboxed Comparator verdicts and ordinary build.
+2026-12-05T20:32:06.1672783Z Checked source: [historical source identifier omitted]
+2026-12-05T20:32:06.1674539Z Audited base: [historical source identifier omitted]
+2026-12-05T20:32:06.1684372Z Linux 7.0.0-1020-azure #21~24.04.2-Ubuntu SMP PREEMPT Tue Nov 10 01:36:36 UTC 2026 x86_64
+2026-12-05T20:32:06.7423690Z landrun version 0.2.0
+2026-12-05T20:32:06.7476945Z [landrun:warn] 2026/12/05 20:32:06 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+2026-12-05T20:32:06.7513728Z [landrun] 2026/12/05 20:32:06 Landlock restrictions applied successfully
+2026-12-05T20:32:06.7574331Z [landlock-probe] exit 0
+2026-12-05T20:32:09.3446147Z <temporary-path> OK
+2026-12-05T20:32:18.3092312Z Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+2026-12-05T20:32:19.0141002Z [comparator-landrun-adapter] exit 0
+2026-12-05T20:32:19.0143135Z [comparator-build] taskset -c 0\,1 lake build comparator lean4export lean4checker
+2026-12-05T20:32:55.6340962Z Build completed successfully (30 jobs).
+2026-12-05T20:32:55.6398083Z [comparator-build] exit 0
+2026-12-05T20:34:31.2171020Z mathlib f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+2026-12-05T20:34:31.2172227Z plausible dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805
+2026-12-05T20:34:31.2173021Z LeanSearchClient 99657ad92e23804e279f77ea6dbdeebaa1317b98
+2026-12-05T20:34:31.2173823Z importGraph d768126816be17600904726ca7976b185786e6b9
+2026-12-05T20:34:31.2174528Z proofwidgets 556caed0eadb7901e068131d1be208dd907d07a2
+2026-12-05T20:34:31.2175196Z aesop 725ac8cd67acd70a7beaf47c3725e23484c1ef50
+2026-12-05T20:34:31.2175804Z Qq dea6a3361fa36d5a13f87333dc506ada582e025c
+2026-12-05T20:34:31.2176440Z batteries 8da40b72fece29b7d3fe3d768bac4c8910ce9bee
+2026-12-05T20:34:31.2177076Z Cli 91c18fa62838ad0ab7384c03c9684d99d306e1da
+2026-12-05T20:34:31.2229287Z [dependency-pins] exit 0
+2026-12-05T20:34:31.2589035Z [comparator-main] taskset -c 0\,1 lake env comparator <temporary-path>
+2026-12-05T20:34:32.1334209Z Building Challenge
+2026-12-05T20:34:32.2500788Z [landrun:warn] 2026/12/05 20:34:32 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+2026-12-05T20:34:32.2502899Z [landrun] 2026/12/05 20:34:32 Landlock restrictions applied successfully
+2026-12-05T20:34:32.2521182Z [landrun] 2026/12/05 20:34:32 Executing: [lake build Challenge]
+2026-12-05T20:37:31.0755649Z Build completed successfully (3203 jobs).
+2026-12-05T20:37:44.6823682Z Exporting #[BaileyKeating.ComparatorChecks.symplecticPolynomial, BaileyKeating.ComparatorChecks.orthogonalPolynomial, BaileyKeating.ComparatorChecks.symplecticGTCount, BaileyKeating.ComparatorChecks.symplecticPrintedCount, BaileyKeating.ComparatorChecks.orthogonalGTCount, BaileyKeating.ComparatorChecks.orthogonalReducedCount, BaileyKeating.ComparatorChecks.orthogonalExceptional, BaileyKeating.ComparatorChecks.symplecticMain, BaileyKeating.ComparatorChecks.symmetryCount, BaileyKeating.ComparatorChecks.symmetryProduct, BaileyKeating.ComparatorChecks.symmetryMain, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight] from Challenge
+2026-12-05T20:37:44.6829273Z Building Solution
+2026-12-05T20:37:44.7716253Z [landrun:warn] 2026/12/05 20:37:44 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+2026-12-05T20:37:44.7734256Z [landrun] 2026/12/05 20:37:44 Landlock restrictions applied successfully
+2026-12-05T20:37:44.7735373Z [landrun] 2026/12/05 20:37:44 Executing: [lake build Solution]
+2026-12-05T20:55:31.2856969Z Build completed successfully (3668 jobs).
+2026-12-05T20:59:05.9749648Z Exporting #[BaileyKeating.ComparatorChecks.symplecticPolynomial, BaileyKeating.ComparatorChecks.orthogonalPolynomial, BaileyKeating.ComparatorChecks.symplecticGTCount, BaileyKeating.ComparatorChecks.symplecticPrintedCount, BaileyKeating.ComparatorChecks.orthogonalGTCount, BaileyKeating.ComparatorChecks.orthogonalReducedCount, BaileyKeating.ComparatorChecks.orthogonalExceptional, BaileyKeating.ComparatorChecks.symplecticMain, BaileyKeating.ComparatorChecks.symmetryCount, BaileyKeating.ComparatorChecks.symmetryProduct, BaileyKeating.ComparatorChecks.symmetryMain, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight] from Solution
+2026-12-05T20:59:05.9785443Z Running Lean default kernel on solution.
+2026-12-05T20:59:05.9788473Z Lean default kernel accepts the solution
+2026-12-05T20:59:05.9790647Z Your solution is okay!
+2026-12-05T20:59:06.1538148Z [comparator-main] exit 0
+2026-12-05T20:59:06.2249031Z [lean-replay-main] taskset -c 0\,1 lake env <temporary-path> Solution
+2026-12-05T20:59:11.2449975Z [lean-replay-main] exit 0
+2026-12-05T20:59:11.2473911Z [solution-probe-main] taskset -c 0\,1 lake env lean <temporary-path>
+2026-12-05T20:59:41.7342771Z [solution-probe-main] exit 0
+2026-12-05T20:59:41.7398372Z [challenge-imports-main] taskset -c 0\,1 lake env lean <temporary-path>
+2026-12-05T20:59:45.0683875Z [challenge-imports-main] exit 0
+2026-12-05T20:59:45.1122170Z [comparator-corrected-orthogonal] taskset -c 0\,1 lake env comparator <temporary-path>
+2026-12-05T20:59:45.9978836Z Building CorrectedOrthogonal.Challenge
+2026-12-05T20:59:46.2006800Z [landrun:warn] 2026/12/05 20:59:46 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+2026-12-05T20:59:46.2012390Z [landrun] 2026/12/05 20:59:46 Landlock restrictions applied successfully
+2026-12-05T20:59:46.2020478Z [landrun] 2026/12/05 20:59:46 Executing: [lake build CorrectedOrthogonal.Challenge]
+2026-12-05T20:59:54.0283722Z Build completed successfully (3483 jobs).
+2026-12-05T21:00:06.3985113Z Exporting #[BaileyKeating.ComparatorChecks.orthogonalCorrectedMain, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight] from CorrectedOrthogonal.Challenge
+2026-12-05T21:00:06.3987349Z Building CorrectedOrthogonal.Solution
+2026-12-05T21:00:06.5235158Z [landrun:warn] 2026/12/05 21:00:06 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+2026-12-05T21:00:06.5244617Z [landrun] 2026/12/05 21:00:06 Landlock restrictions applied successfully
+2026-12-05T21:00:06.5247561Z [landrun] 2026/12/05 21:00:06 Executing: [lake build CorrectedOrthogonal.Solution]
+2026-12-05T21:00:13.6162957Z Build completed successfully (3643 jobs).
+2026-12-05T21:03:36.1263007Z Exporting #[BaileyKeating.ComparatorChecks.orthogonalCorrectedMain, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight] from CorrectedOrthogonal.Solution
+2026-12-05T21:03:36.1275006Z Running Lean default kernel on solution.
+2026-12-05T21:03:36.1280748Z Lean default kernel accepts the solution
+2026-12-05T21:03:36.1282955Z Your solution is okay!
+2026-12-05T21:03:36.2132375Z [comparator-corrected-orthogonal] exit 0
+2026-12-05T21:03:36.2800021Z [lean-replay-corrected-orthogonal] taskset -c 0\,1 lake env <temporary-path> CorrectedOrthogonal.Solution
+2026-12-05T21:03:41.3169179Z [lean-replay-corrected-orthogonal] exit 0
+2026-12-05T21:03:41.3185994Z [solution-probe-corrected-orthogonal] taskset -c 0\,1 lake env lean <temporary-path>
+2026-12-05T21:03:47.2529658Z [solution-probe-corrected-orthogonal] exit 0
+2026-12-05T21:03:47.2559341Z [challenge-imports-corrected-orthogonal] taskset -c 0\,1 lake env lean <temporary-path>
+2026-12-05T21:03:50.5827235Z [challenge-imports-corrected-orthogonal] exit 0
+2026-12-05T21:03:50.5853145Z [project-build] taskset -c 0\,1 lake build
+2026-12-05T21:04:28.0881553Z Build completed successfully (3681 jobs).
+2026-12-05T21:04:28.1239242Z [project-build] exit 0
+2026-12-05T21:04:28.1581685Z BaileyKeating/OrthogonalVolumeAsymptotic.lean:10:constant is the sum of their volumes in the corrected charts, rather than
+2026-12-05T21:04:28.1631223Z BaileyKeating/RecursiveCoefficientRings.lean:70:constant series in the newly adjoined first variable. -/
+2026-12-05T21:04:28.1763151Z Unexpected proof hole or axiom declaration in production or solution files.
+2026-12-05T21:04:29.6268338Z Verification exit status: 1

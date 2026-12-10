@@ -1,0 +1,11 @@
+Standalone Nanoda 0.4.9-beta (8d68231443e6b5f859697822f4e5915f0a19258f), CorrectedOrthogonal.Solution, 1 targets
+2026-12-05T20:32:08Z
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 56791 declarations with no errors
+Export and Nanoda exit statuses: 0 0
+2026-12-05T20:33:56Z

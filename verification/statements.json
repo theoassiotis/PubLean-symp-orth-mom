@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "paper": "Theorem 1.1 polynomiality / Proposition 3.1",
+      "declaration": "BaileyKeating.ComparatorChecks.symplecticPolynomial",
+      "solution": "comparators/Solution.lean",
+      "signature": "theorem symplecticPolynomial (k β : ℕ) :\n    ∃ p : ℚ[X], ∀ N : ℕ,\n      Analytic.momentSp N k β = ((p.eval (N : ℚ) : ℚ) : ℝ)",
+      "signature_token_sha256": "c5adacbcffe4b159c4ee5a7ca930f7117fc692ade163ba4f5b2392b4d367317d",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Theorem 1.2 polynomiality / Proposition 3.1",
+      "declaration": "BaileyKeating.ComparatorChecks.orthogonalPolynomial",
+      "solution": "comparators/Solution.lean",
+      "signature": "theorem orthogonalPolynomial (k β : ℕ) :\n    ∃ p : ℚ[X], ∀ N : ℕ, 0 < N →\n      Analytic.momentSO N k β = ((p.eval (N : ℚ) : ℚ) : ℝ)",
+      "signature_token_sha256": "bb218f8c866bbcda08e1e12b87ef0b5903475748495cf8fe28eed8d15628ad24",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Proposition 4.1",
+      "declaration": "BaileyKeating.ComparatorChecks.symplecticGTCount",
+      "solution": "comparators/Solution.lean",
+      "signature": "theorem symplecticGTCount (N k β : ℕ) :\n    (Analytic.momentSp N k β : ℂ) = (Nat.card (GTSp N k β) : ℂ)",
+      "signature_token_sha256": "dd45b92d02dce51a4510459e0dab1e68251a23691fc646a07dad2483d321f6f1",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Proposition 4.2",
+      "declaration": "BaileyKeating.ComparatorChecks.symplecticPrintedCount",
+      "solution": "comparators/Solution.lean",
+      "signature": "theorem symplecticPrintedCount (N k β : ℕ) :\n    Analytic.momentSp N k β = (Nat.card (PrintedISp N k β) : ℝ)",
+      "signature_token_sha256": "2775f92a18fbb9f0740c5a9dfc45d92e3ca404e522acc72de9da59c49dbc4eb9",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Proposition 5.1",
+      "declaration": "BaileyKeating.ComparatorChecks.orthogonalGTCount",
+      "solution": "comparators/Solution.lean",
+      "signature": "theorem orthogonalGTCount (N k β : ℕ) :\n    Analytic.momentSO N k β = (Nat.card (Orthogonal.GT N k β) : ℝ)",
+      "signature_token_sha256": "fd8aa143906d536331f667c4d7709a1503c619e33a1e2a49fba3f71b1dbbfb4d",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Proposition 5.3",
+      "declaration": "BaileyKeating.ComparatorChecks.orthogonalReducedCount",
+      "solution": "comparators/Solution.lean",
+      "signature": "theorem orthogonalReducedCount (N k β : ℕ) :\n    Analytic.momentSO N k β =\n      ∑ ε : Fin (2 * (k * β)) → Bool, (Nat.card (reducedSector N k β ε) : ℝ)",
+      "signature_token_sha256": "a59a7f939b93a38892011ea4337cfe1e16be8a39fffdec36684db77e5045452b",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Proposition 5.2 and rank-zero boundary",
+      "declaration": "BaileyKeating.ComparatorChecks.orthogonalExceptional",
+      "solution": "comparators/Solution.lean",
+      "signature": "theorem orthogonalExceptional (N : ℕ) :\n    Analytic.momentSO N 1 1 = if N = 0 then 1 else 2 * ((N : ℝ) + 1)",
+      "signature_token_sha256": "577df9ad8925ab44919a7e8057173c5a8a4719d8f57e3112855533a2a306e03c",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Theorem 1.1 with C2",
+      "declaration": "BaileyKeating.ComparatorChecks.symplecticMain",
+      "solution": "comparators/Solution.lean",
+      "signature": "theorem symplecticMain {k β : ℕ} (hk : 0 < k) (hβ : 0 < β) :\n    ∃ p : ℝ[X],\n      (∀ N : ℕ, p.eval (N : ℝ) = Analytic.momentSp N k β) ∧\n      (∀ N : ℕ, p.eval (N : ℝ) = (Nat.card (PrintedISp N k β) : ℝ)) ∧\n      p.natDegree = (k * β) * (2 * (k * β) + 1) - k ∧\n      p.leadingCoeff = spVolume hk hβ ∧ 0 < spVolume hk hβ ∧\n      (fun N : ℕ => Analytic.momentSp N k β -\n        spVolume hk hβ * (N : ℝ) ^ ((k * β) * (2 * (k * β) + 1) - k)) =O[atTop]\n        (fun N : ℕ => (N : ℝ) ^ ((k * β) * (2 * (k * β) + 1) - k - 1))",
+      "signature_token_sha256": "83aeb544dd99fb5182e83ded0d0fa270134a410b7255f65b6b1ed1632d7f2cbb",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Proposition 4.4",
+      "declaration": "BaileyKeating.ComparatorChecks.symmetryCount",
+      "solution": "comparators/Solution.lean",
+      "signature": "theorem symmetryCount (N s : ℕ) :\n    symmetryIntegral N s = (Nat.card (TypeC.Pattern (symmetryRectangle s N)) : ℂ)",
+      "signature_token_sha256": "9dc38d139ac4ca2e05b59525e8f77107d6255b6b8f07736d0d768470cfa62fde",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Symmetry-point product identity",
+      "declaration": "BaileyKeating.ComparatorChecks.symmetryProduct",
+      "solution": "comparators/Solution.lean",
+      "signature": "theorem symmetryProduct (N s : ℕ) :\n    (symmetryIntegral N s).re =\n      (((∏ i : Fin s, ((N : ℚ) + (s - i.val : ℕ)) / (s - i.val : ℕ)) *\n        ∏ i : Fin s, ∏ j ∈ Finset.Ioi i,\n          (2 * (N : ℚ) + (s - i.val : ℕ) + (s - j.val : ℕ)) /\n            ((s - i.val + (s - j.val) : ℕ) : ℚ) : ℚ) : ℝ)",
+      "signature_token_sha256": "61550f209c37c0235887d75592f9ee3ea0a7f311cec0c37946fac94dad22651e",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Propositions 4.5, 4.7 and symmetry asymptotic",
+      "declaration": "BaileyKeating.ComparatorChecks.symmetryMain",
+      "solution": "comparators/Solution.lean",
+      "signature": "theorem symmetryMain (s : ℕ) :\n    ∃ p : ℝ[X],\n      (∀ N : ℕ, p.eval (N : ℝ) = (symmetryIntegral N s).re) ∧\n      p.natDegree = s * (s + 1) / 2 ∧ p.leadingCoeff = symmetryConstant s ∧\n      volume (symmetryUnitRegion s) = ENNReal.ofReal (symmetryConstant s) ∧\n      (fun N : ℕ => (symmetryIntegral N s).re -\n        symmetryConstant s * (N : ℝ) ^ (s * (s + 1) / 2)) =O[atTop]\n        (fun N : ℕ => (N : ℝ) ^ (s * (s + 1) / 2 - 1))",
+      "signature_token_sha256": "b923edfcc24940213111863603d0717c07a62b20e9d3907c006d67410256b3f3",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Theorem 1.2 with corrected coefficient C1",
+      "declaration": "BaileyKeating.ComparatorChecks.orthogonalCorrectedMain",
+      "solution": "comparators/CorrectedOrthogonal/Solution.lean",
+      "signature": "theorem orthogonalCorrectedMain {k β : ℕ} (hk : 0 < k) (hβ : 0 < β) (hq : 2 ≤ k * β) :\n    ∃ p : ℝ[X],\n      (∀ N : ℕ, 0 < N → p.eval (N : ℝ) = Analytic.momentSO N k β) ∧\n      (∀ N : ℕ, 0 < N → p.eval (N : ℝ) = (Nat.card (Orthogonal.GT N k β) : ℝ)) ∧\n      p.natDegree = (k * β) * (2 * (k * β) - 1) - k ∧\n      p.leadingCoeff = soVolume hk hβ hq ∧ 0 < soVolume hk hβ hq ∧\n      (fun N : ℕ => Analytic.momentSO N k β -\n        soVolume hk hβ hq * (N : ℝ) ^ ((k * β) * (2 * (k * β) - 1) - k)) =O[atTop]\n        (fun N : ℕ => (N : ℝ) ^ ((k * β) * (2 * (k * β) - 1) - k - 1))",
+      "signature_token_sha256": "ac24bedd08e68bfda920abbcb778e5436464704642a7cad8dc4caac4e208a3f7",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    }
+  ],
+  "definitions": [
+    {
+      "module": "comparators/ComparatorObjects.lean",
+      "executable_token_sha256": "d985899382c43c6d80de69434012a7df380439c2b4d87aa5e4a5623e7cdfb3ad"
+    },
+    {
+      "module": "comparators/CorrectedOrthogonal/ComparatorObjects.lean",
+      "executable_token_sha256": "d8fb691ad5cb26b57971d9a26c14da3c2e9c16bea0331b96df92c639b00dd8c3"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+BaileyKeating.ComparatorChecks.symplecticPolynomial (k β : ℕ) :
+  ∃ p, ∀ (N : ℕ), BaileyKeating.Analytic.momentSp N k β = ↑(Polynomial.eval (↑N) p)
+'BaileyKeating.ComparatorChecks.symplecticPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+BaileyKeating.ComparatorChecks.orthogonalPolynomial (k β : ℕ) :
+  ∃ p, ∀ (N : ℕ), 0 < N → BaileyKeating.Analytic.momentSO N k β = ↑(Polynomial.eval (↑N) p)
+'BaileyKeating.ComparatorChecks.orthogonalPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+BaileyKeating.ComparatorChecks.symplecticGTCount (N k β : ℕ) :
+  ↑(BaileyKeating.Analytic.momentSp N k β) = ↑(Nat.card (BaileyKeating.GTSp N k β))
+'BaileyKeating.ComparatorChecks.symplecticGTCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+BaileyKeating.ComparatorChecks.symplecticPrintedCount (N k β : ℕ) :
+  BaileyKeating.Analytic.momentSp N k β = ↑(Nat.card (BaileyKeating.PrintedISp N k β))
+'BaileyKeating.ComparatorChecks.symplecticPrintedCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+BaileyKeating.ComparatorChecks.orthogonalGTCount (N k β : ℕ) :
+  BaileyKeating.Analytic.momentSO N k β = ↑(Nat.card (BaileyKeating.Orthogonal.GT N k β))
+'BaileyKeating.ComparatorChecks.orthogonalGTCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+BaileyKeating.ComparatorChecks.orthogonalReducedCount (N k β : ℕ) :
+  BaileyKeating.Analytic.momentSO N k β = ∑ ε, ↑(Nat.card (BaileyKeating.ComparatorChecks.reducedSector N k β ε))
+'BaileyKeating.ComparatorChecks.orthogonalReducedCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+BaileyKeating.ComparatorChecks.orthogonalExceptional (N : ℕ) :
+  BaileyKeating.Analytic.momentSO N 1 1 = if N = 0 then 1 else 2 * (↑N + 1)
+'BaileyKeating.ComparatorChecks.orthogonalExceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+BaileyKeating.ComparatorChecks.symplecticMain {k β : ℕ} (hk : 0 < k) (hβ : 0 < β) :
+  ∃ p,
+    (∀ (N : ℕ), Polynomial.eval (↑N) p = BaileyKeating.Analytic.momentSp N k β) ∧
+      (∀ (N : ℕ), Polynomial.eval (↑N) p = ↑(Nat.card (BaileyKeating.PrintedISp N k β))) ∧
+        p.natDegree = k * β * (2 * (k * β) + 1) - k ∧
+          p.leadingCoeff = BaileyKeating.ComparatorChecks.spVolume hk hβ ∧
+            0 < BaileyKeating.ComparatorChecks.spVolume hk hβ ∧
+              (fun N =>
+                  BaileyKeating.Analytic.momentSp N k β -
+                    BaileyKeating.ComparatorChecks.spVolume hk hβ *
+                      ↑N ^ (k * β * (2 * (k * β) + 1) - k)) =O[Filter.atTop]
+                fun N => ↑N ^ (k * β * (2 * (k * β) + 1) - k - 1)
+'BaileyKeating.ComparatorChecks.symplecticMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+BaileyKeating.ComparatorChecks.symmetryCount (N s : ℕ) :
+  BaileyKeating.ComparatorChecks.symmetryIntegral N s =
+    ↑(Nat.card (BaileyKeating.TypeC.Pattern (BaileyKeating.ComparatorChecks.symmetryRectangle s N)))
+'BaileyKeating.ComparatorChecks.symmetryCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+BaileyKeating.ComparatorChecks.symmetryProduct (N s : ℕ) :
+  (BaileyKeating.ComparatorChecks.symmetryIntegral N s).re =
+    ↑((∏ i, (↑N + ↑(s - ↑i)) / ↑(s - ↑i)) *
+        ∏ i, ∏ j ∈ Finset.Ioi i, (2 * ↑N + ↑(s - ↑i) + ↑(s - ↑j)) / ↑(s - ↑i + (s - ↑j)))
+'BaileyKeating.ComparatorChecks.symmetryProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+BaileyKeating.ComparatorChecks.symmetryMain (s : ℕ) :
+  ∃ p,
+    (∀ (N : ℕ), Polynomial.eval (↑N) p = (BaileyKeating.ComparatorChecks.symmetryIntegral N s).re) ∧
+      p.natDegree = s * (s + 1) / 2 ∧
+        p.leadingCoeff = BaileyKeating.ComparatorChecks.symmetryConstant s ∧
+          MeasureTheory.volume (BaileyKeating.ComparatorChecks.symmetryUnitRegion s) =
+              ENNReal.ofReal (BaileyKeating.ComparatorChecks.symmetryConstant s) ∧
+            (fun N =>
+                (BaileyKeating.ComparatorChecks.symmetryIntegral N s).re -
+                  BaileyKeating.ComparatorChecks.symmetryConstant s * ↑N ^ (s * (s + 1) / 2)) =O[Filter.atTop]
+              fun N => ↑N ^ (s * (s + 1) / 2 - 1)
+'BaileyKeating.ComparatorChecks.symmetryMain' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+$ lake env lean comparators/ProductionProbe.lean
+Production and solution declaration scan complete.
+Exit 0.
+The ordinary library transitively imports all 334 source modules under BaileyKeating, in addition to its root.
+Control: inspect the existing Challenge.symplecticPolynomial placeholder and the imported Classical.choice axiom.
+Both declaration-audit controls passed.
+Exit 0.

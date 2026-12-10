@@ -1,0 +1,13 @@
+BaileyKeating.ComparatorChecks.orthogonalCorrectedMain {k β : ℕ} (hk : 0 < k) (hβ : 0 < β) (hq : 2 ≤ k * β) :
+  ∃ p,
+    (∀ (N : ℕ), 0 < N → Polynomial.eval (↑N) p = BaileyKeating.Analytic.momentSO N k β) ∧
+      (∀ (N : ℕ), 0 < N → Polynomial.eval (↑N) p = ↑(Nat.card (BaileyKeating.Orthogonal.GT N k β))) ∧
+        p.natDegree = k * β * (2 * (k * β) - 1) - k ∧
+          p.leadingCoeff = BaileyKeating.ComparatorChecks.soVolume hk hβ hq ∧
+            0 < BaileyKeating.ComparatorChecks.soVolume hk hβ hq ∧
+              (fun N =>
+                  BaileyKeating.Analytic.momentSO N k β -
+                    BaileyKeating.ComparatorChecks.soVolume hk hβ hq *
+                      ↑N ^ (k * β * (2 * (k * β) - 1) - k)) =O[Filter.atTop]
+                fun N => ↑N ^ (k * β * (2 * (k * β) - 1) - k - 1)
+'BaileyKeating.ComparatorChecks.orthogonalCorrectedMain' depends on axioms: [propext, Classical.choice, Quot.sound]

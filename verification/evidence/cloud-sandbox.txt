@@ -1,0 +1,4 @@
+Linux 6.18.64 #1 SMP Fri Nov 20 00:21:14 UTC 2026 x86_64
+landrun version 0.2.0
+[landrun:error] 2026/12/05 20:25:27 Failed to apply sandbox: kernel supports Landlock ABI v0, but filesystem restrictions needs ABI v1; --rw/--rwx on a directory (rename/link across directories) needs ABI v2; upgrade the kernel, drop these options, or pass --best-effort to run with weaker restrictions
+Strict Landlock probe exit: 1

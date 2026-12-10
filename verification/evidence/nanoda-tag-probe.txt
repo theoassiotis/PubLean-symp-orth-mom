@@ -1,0 +1,4 @@
+Nanoda v0.3.2 (66cca78149555a92b7d7a919acd88d3878b83302) with the pinned lean4export.
+The release built with Rust 1.90.0. The exporter-to-checker probe exited 1 / 1.
+The checker reported "invalid digit found in string". The exporter then
+reported a broken pipe. This run yielded no kernel verdict.

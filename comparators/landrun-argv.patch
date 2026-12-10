@@ -1,0 +1,10 @@
+diff --git a/Main.lean b/Main.lean
+index 13db463..7b41ddc 100644
+--- a/Main.lean
++++ b/Main.lean
+@@ -80 +80 @@ def buildLandrunArgs (spawnArgs : LandrunArgs) : Array String :=
+-  let args := #["--best-effort", "--ro", "/", "--rw", "/dev", "-ldd", "-add-exec"]
++  let args := #["--ro", "/", "--rw", "/dev", "-ldd", "-add-exec"]
+@@ -85 +85 @@ def buildLandrunArgs (spawnArgs : LandrunArgs) : Array String :=
+-  args ++ #[spawnArgs.cmd] ++ spawnArgs.args
++  args ++ #["--", spawnArgs.cmd] ++ spawnArgs.args

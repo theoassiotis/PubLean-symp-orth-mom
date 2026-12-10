@@ -1,0 +1,38 @@
+Lean 4.24.0 with the pinned dependency cache.
+$ lake build
+✔ [3672/3681] Built BaileyKeating.OrthogonalInteriorPoint (2.8s)
+✔ [3673/3681] Built BaileyKeating.OrthogonalRegionVolume (2.8s)
+✔ [3674/3681] Built BaileyKeating.OrthogonalHomogeneousRows (3.2s)
+✔ [3675/3681] Built BaileyKeating.OrthogonalVolumeAsymptotic (3.3s)
+✔ [3676/3681] Built BaileyKeating.OrthogonalPositiveEhrhart (4.2s)
+✔ [3677/3681] Built BaileyKeating.OrthogonalPolynomialTail (2.6s)
+✔ [3678/3681] Built BaileyKeating.GeneralOrthogonalPolynomiality (2.3s)
+✔ [3679/3681] Built BaileyKeating.OrthogonalMainTheorem (2.2s)
+✔ [3680/3681] Built BaileyKeating (2.3s)
+Build completed successfully (3681 jobs).
+Exit 0.
+$ lake build Challenge Solution CorrectedOrthogonal.Challenge CorrectedOrthogonal.Solution
+✔ [3667/3674] Built ComparatorObjects (2.7s)
+✔ [3668/3674] Built CorrectedOrthogonal.ComparatorObjects (2.7s)
+✔ [3669/3674] Built Solution (2.5s)
+⚠ [3671/3674] Built Challenge (2.7s)
+warning: comparators/Challenge.lean:10:8: declaration uses 'sorry'
+warning: comparators/Challenge.lean:15:8: declaration uses 'sorry'
+warning: comparators/Challenge.lean:20:8: declaration uses 'sorry'
+warning: comparators/Challenge.lean:24:8: declaration uses 'sorry'
+warning: comparators/Challenge.lean:28:8: declaration uses 'sorry'
+warning: comparators/Challenge.lean:32:8: declaration uses 'sorry'
+warning: comparators/Challenge.lean:37:8: declaration uses 'sorry'
+warning: comparators/Challenge.lean:41:8: declaration uses 'sorry'
+warning: comparators/Challenge.lean:52:8: declaration uses 'sorry'
+warning: comparators/Challenge.lean:56:8: declaration uses 'sorry'
+warning: comparators/Challenge.lean:64:8: declaration uses 'sorry'
+✔ [3673/3674] Built CorrectedOrthogonal.Solution (2.8s)
+⚠ [3674/3674] Built CorrectedOrthogonal.Challenge (2.3s)
+warning: comparators/CorrectedOrthogonal/Challenge.lean:10:8: declaration uses 'sorry'
+Build completed successfully (3674 jobs).
+Exit 0.
+$ lake env <pinned lean4checker> Solution
+Exit 0.
+$ lake env <pinned lean4checker> CorrectedOrthogonal.Solution
+Exit 0.

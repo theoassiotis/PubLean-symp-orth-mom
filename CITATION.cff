@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the mathematical paper when using this formalisation."
+type: software
+license: Apache-2.0
+title: "Symplectic and orthogonal moments of moments: Lean formalisation"
+authors:
+  - family-names: Assiotis
+  - family-names: Bailey
+  - family-names: Keating
+preferred-citation:
+  type: article
+  title: "On the moments of the moments of the characteristic polynomials of Haar distributed symplectic and orthogonal matrices"
+  authors:
+    - family-names: Assiotis
+    - family-names: Bailey
+    - family-names: Keating
+  year: 2022
+  url: "https://arxiv.org/abs/1910.12576v2"
