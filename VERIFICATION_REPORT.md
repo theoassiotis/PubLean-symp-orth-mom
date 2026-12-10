@@ -46,5 +46,48 @@ Lightweight checks establish lexical source preservation, pinned dependencies,
 local import completeness, exact challenge/solution signatures, the isolated
 challenge placeholders, file inventory and hashes, documentation links,
 and the absence of excluded material. They include shell syntax checks.
-No fresh clean build, Comparator run or proof-export/kernel replay was
-performed on this packaged snapshot.
+These source-package checks are supplemented by the clean-checkout compilation below.
+
+
+## Clean-checkout verification, 10 December 2026
+
+The tested source commit is `32524e214a2602e4713afa7a4f1f903e81e9ab47`.
+It contains the reviewed mathematical snapshot and was cloned into a fresh
+isolated Linux x86-64 checkout with no project build outputs.
+All 335 production source files and the solution interfaces were compiled from source.
+The required QICLean ports were supplied by the package itself.
+Public dependencies were fetched at the lockfile revisions, and the standard public
+Mathlib cache supplied 3,330 dependency artifacts. No companion checkout or
+previous project build output was used.
+
+The environment used Linux kernel 6.18.64, Lean 4.24.0
+(release commit `797c613eb9b6d4ec95db23e3e00af9ac6657f24b`),
+Python 3.12.14 and a two-CPU affinity limit with `LEAN_NUM_THREADS=2`.
+The command was `bash scripts/verify.sh`.
+
+| Check | Outcome |
+| --- | --- |
+| Source, inventory, dependency and statement checks | Exit 0 |
+| Ordinary `lake build` | Exit 0, 3,681 jobs |
+| `lake build Solution CorrectedOrthogonal.Solution` | Exit 0 |
+| `lake env lean verification/Check.lean` | Exit 0, all twelve explicit theorem types consumed |
+| Twelve transitive axiom reports | Only `propext`, `Classical.choice` and `Quot.sound` |
+| `lake env lean comparators/ProductionProbe.lean` | Exit 0 |
+
+The initial dependency-cache request exited 1 because the default cache directory
+was read-only. A retry using a task-local `XDG_CACHE_HOME` exited 0.
+
+The historical evidence copies retain their original outcomes. Their fourteen
+recorded hashes and the executable-token correspondence for the 342 existing
+production and comparison source files were checked against this source.
+The build compiles the packaged exact-type consumer introduced during release preparation.
+No new Comparator, export/kernel replay or Nanoda campaign was run.
+Compilation establishes acceptance of the recorded Lean interfaces. The
+mathematical scope and corrections remain as stated in
+[CORRESPONDENCE.md](CORRESPONDENCE.md) and [CORRECTIONS.md](CORRECTIONS.md).
+
+[Build log](verification/evidence/clean-build-20261210.log) and
+[structured results](verification/evidence/clean-build-20261210.json)
+record this run separately from historical verification.
+The later evidence/report commit changes documentation and file inventories only;
+mathematical source, checking scripts and build inputs are identical to the tested commit.

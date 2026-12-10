@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "tested_source_commit": "32524e214a2602e4713afa7a4f1f903e81e9ab47",
+  "mathematical_source_sha256": "0c22807018dba7ab8d64439e908dee2c35cc1cbf147cf0d0ecf0580778912dfc",
+  "environment": {
+    "os": "Linux x86_64",
+    "kernel": "6.18.64",
+    "python": "3.12.14",
+    "cpu_limit": 2
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "release_commit": "797c613eb9b6d4ec95db23e3e00af9ac6657f24b"
+  },
+  "start_utc": "2026-12-10T12:40:51.873944+00:00",
+  "end_utc": "2026-12-10T12:54:50.314770+00:00",
+  "command": "bash scripts/verify.sh",
+  "exit_status": 0,
+  "fresh_owned_source_compilation": true,
+  "dependencies": "Pinned public Git sources and 3330 public Mathlib cache files.",
+  "initial_cache_attempt": {
+    "exit_status": 1,
+    "reason": "Default cache directory was read-only."
+  },
+  "cache_retry": {
+    "exit_status": 0,
+    "change": "Task-local XDG_CACHE_HOME."
+  },
+  "checks": {
+    "ordinary_build": 0,
+    "solution_build": 0,
+    "exact_type_consumers": 0,
+    "declaration_audit": 0
+  },
+  "new_comparator_or_external_kernel_runs": false,
+  "log_sha256": "c6dca846669b7c482d02e32d54f9351b4166f9c0fdba60f6408e57b2f6fa4650"
+}
